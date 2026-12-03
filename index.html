@@ -1,0 +1,1256 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生的坤与女生的桃子_网络梗文化解析_性别视角下的流行语</title>
+<meta name="description" content="男生的坤与女生的桃子是当下网络流行语中的两种性别化梗表达。本页整理两类梗的来源演变、使用场景、语义差异对照、典型例句与社区讨论动态，适合关注网络文化、性别语言与社媒热词的人参考。">
+<meta name="keywords" content="网络流行语,性别化表达,梗文化,社媒热词,语义演变">
+<style>
+:root{
+  --brand:#3b3f8f;
+  --brand-2:#6c5ce7;
+  --peach:#e8825a;
+  --peach-soft:#fceee7;
+  --ink:#1c1d2b;
+  --ink-2:#3f4356;
+  --ink-3:#6d7288;
+  --line:#e4e6ef;
+  --bg:#f6f7fb;
+  --panel:#ffffff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 4px 18px rgba(28,29,43,.07);
+  --shadow-lg:0 14px 40px rgba(28,29,43,.12);
+  --ann-h:44px;
+  --head-h:66px;
+  --max:1300px;
+  --gap:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+section[id],div[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* ============ 公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#fff;
+  display:flex;align-items:center;
+  font-size:13px;
+}
+.announce .wrap{
+  max-width:var(--max);margin:0 auto;width:100%;
+  padding:0 20px;display:flex;align-items:center;gap:12px;
+  overflow:hidden;
+}
+.announce .dot{width:8px;height:8px;border-radius:50%;background:#ffe07a;flex:none;box-shadow:0 0 0 3px rgba(255,224,122,.25)}
+.announce .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .tag{
+  flex:none;background:rgba(255,255,255,.18);
+  padding:2px 9px;border-radius:20px;font-size:12px;letter-spacing:.03em;
+}
+.announce a.jump{margin-left:auto;flex:none;font-size:12.5px;opacity:.92;border-bottom:1px dashed rgba(255,255,255,.6);padding-bottom:1px}
+
+/* ============ 页头 ============ */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+  display:flex;align-items:center;
+}
+.site-head .wrap{
+  max-width:var(--max);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:18px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo .mark{
+  width:36px;height:36px;flex:none;
+  border-radius:11px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--peach) 130%);
+  display:grid;place-items:center;
+}
+.logo .mark svg{width:22px;height:22px}
+.logo .name{font-size:16.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.logo .name span{color:var(--peach)}
+.nav{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--peach-soft);color:var(--peach)}
+.head-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search-box{position:relative}
+.search-box input{
+  width:180px;padding:8px 12px 8px 32px;
+  border:1px solid var(--line);border-radius:20px;
+  font-size:13.5px;background:var(--bg);color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{width:220px;background:#fff;border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(108,92,231,.12)}
+.search-box .ico{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--ink-3);pointer-events:none}
+.btn-ghost{
+  padding:8px 14px;border-radius:20px;border:1px solid var(--line);
+  background:#fff;font-size:13.5px;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+
+/* ============ 首屏 ============ */
+.hero{
+  background:linear-gradient(170deg,#fdf7f3 0%,#f3f2fd 55%,#f6f7fb 100%);
+  border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.hero .wrap{
+  max-width:var(--max);margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:5px 13px;font-size:12.5px;color:var(--ink-3);margin-bottom:18px;
+  box-shadow:var(--shadow);
+}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--peach);display:block}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);
+  letter-spacing:-.01em;line-height:1.2;margin-bottom:16px;
+  background:linear-gradient(100deg,var(--brand) 10%,var(--brand-2) 55%,var(--peach) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .lede{font-size:16px;color:var(--ink-2);max-width:540px;margin-bottom:24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:24px;border:none;cursor:pointer;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:14.5px;font-weight:600;font-family:inherit;
+  box-shadow:0 8px 22px rgba(108,92,231,.32);transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(108,92,231,.4)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:24px;cursor:pointer;
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  font-size:14.5px;font-weight:600;font-family:inherit;transition:.2s;
+}
+.btn-outline:hover{border-color:var(--peach);color:var(--peach)}
+
+.hero-visual{position:relative;height:340px}
+.orb{
+  position:absolute;border-radius:50%;
+  display:grid;place-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.orb-a{
+  width:180px;height:180px;left:14px;top:36px;
+  background:radial-gradient(circle at 32% 28%,#7f74f0,#4c43b8 72%);
+  animation:float1 7s ease-in-out infinite;
+}
+.orb-b{
+  width:150px;height:150px;right:26px;bottom:44px;
+  background:radial-gradient(circle at 34% 30%,#f7a97e,#d96a3f 74%);
+  animation:float2 8s ease-in-out infinite;
+}
+.orb-c{
+  width:76px;height:76px;right:12px;top:8px;
+  background:radial-gradient(circle at 35% 30%,#ffd9c4,#e8825a);
+  animation:float3 6s ease-in-out infinite;
+}
+.orb span{color:#fff;font-size:15px;font-weight:700;letter-spacing:.06em;text-shadow:0 1px 4px rgba(0,0,0,.18)}
+.orb-c span{font-size:12px}
+.hero-visual .ring{
+  position:absolute;inset:20px 8px 20px 8px;
+  border:1.5px dashed rgba(108,92,231,.28);
+  border-radius:50%;
+}
+@keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+@keyframes float3{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+/* ============ 主容器 ============ */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:34px 20px 60px;
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 250px;
+  gap:var(--gap);
+  align-items:start;
+}
+.layout-main{min-width:0}
+
+/* 左频道栏 */
+.channels{
+  position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;box-shadow:var(--shadow);
+}
+.channels h2{
+  font-size:12.5px;color:var(--ink-3);font-weight:600;letter-spacing:.08em;
+  padding:0 8px 10px;text-transform:uppercase;
+}
+.channels ul{list-style:none;margin:0;padding:0}
+.channels li{margin-bottom:2px}
+.channels a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:8px 10px;border-radius:8px;font-size:14px;color:var(--ink-2);
+  transition:.16s;
+}
+.channels a:hover,.channels a.active{background:var(--peach-soft);color:var(--peach);font-weight:600}
+.channels a .n{font-size:11.5px;color:var(--ink-3);font-weight:400}
+.channels a:hover .n,.channels a.active .n{color:var(--peach)}
+
+/* 右辅助栏 */
+.aside{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);
+}
+.panel-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.panel-h h3{font-size:14.5px}
+.panel-h .more{font-size:12px;color:var(--ink-3)}
+.hot-list{list-style:none;margin:0;padding:0;counter-reset:h}
+.hot-list li{
+  counter-increment:h;display:flex;gap:10px;align-items:flex-start;
+  padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.hot-list li:last-child{border-bottom:none;padding-bottom:0}
+.hot-list li::before{
+  content:counter(h);flex:none;width:19px;height:19px;border-radius:6px;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;
+  background:var(--bg);color:var(--ink-3);margin-top:2px;
+}
+.hot-list li:nth-child(1)::before{background:linear-gradient(135deg,var(--peach),#f0a37c);color:#fff}
+.hot-list li:nth-child(2)::before{background:linear-gradient(135deg,var(--brand-2),#9c8ef5);color:#fff}
+.hot-list li:nth-child(3)::before{background:linear-gradient(135deg,var(--brand),#6a6fd0);color:#fff}
+.hot-list a{color:var(--ink-2);line-height:1.5}
+.hot-list a:hover{color:var(--brand-2)}
+.hot-list .meta{display:block;font-size:11.5px;color:var(--ink-3);margin-top:2px}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 15px 14px;font-size:13px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-21px;top:5px;width:9px;height:9px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline .d{display:block;font-size:11.5px;color:var(--ink-3);margin-bottom:2px}
+.timeline b{font-weight:600;color:var(--ink)}
+
+/* ============ 通用板块 ============ */
+.block{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 26px 28px;margin-bottom:var(--gap);box-shadow:var(--shadow);
+}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.block-head h2{font-size:21px;letter-spacing:-.005em;position:relative;padding-left:14px}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--peach));
+}
+.block-head .sub{font-size:13px;color:var(--ink-3);margin-top:4px;padding-left:14px}
+.block-head .link{font-size:13px;color:var(--brand-2);white-space:nowrap}
+.block-head .link:hover{text-decoration:underline}
+
+/* 概览正文 */
+.overview{font-size:15px;color:var(--ink-2)}
+.overview p{margin-bottom:13px}
+.overview .hl{color:var(--peach);font-weight:600}
+.overview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.ov-item{background:var(--bg);border-radius:var(--radius-sm);padding:12px 14px;border:1px solid var(--line)}
+.ov-item h4{font-size:13.5px;margin-bottom:4px;color:var(--ink)}
+.ov-item p{font-size:12.5px;color:var(--ink-3);margin:0;line-height:1.55}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#d6d9e8}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .type{
+  position:absolute;left:9px;top:9px;
+  background:rgba(28,29,43,.78);color:#fff;font-size:11px;
+  padding:3px 9px;border-radius:14px;backdrop-filter:blur(4px);letter-spacing:.02em;
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15px;margin-bottom:7px;line-height:1.4}
+.card h3 a:hover{color:var(--brand-2)}
+.card .desc{font-size:12.8px;color:var(--ink-3);line-height:1.6;flex:1;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{
+  font-size:11.5px;padding:2px 8px;border-radius:12px;
+  background:var(--bg);color:var(--ink-3);border:1px solid var(--line);
+}
+.tag.peach{background:var(--peach-soft);color:#c85f36;border-color:#f6d8c9}
+.tag.brand{background:#eeedfc;color:#5347c4;border-color:#dcd9f7}
+.card .foot{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:11.8px;color:var(--ink-3);padding-top:9px;border-top:1px dashed var(--line);
+}
+.card .foot .hot{color:var(--peach);font-weight:600}
+
+/* 动态列表 */
+.feed{list-style:none;margin:0;padding:0}
+.feed li{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:13px 0;border-bottom:1px dashed var(--line);
+}
+.feed li:first-child{padding-top:0}
+.feed li:last-child{border-bottom:none;padding-bottom:0}
+.feed .time{
+  flex:none;width:78px;font-size:12px;color:var(--ink-3);
+  padding-top:2px;font-variant-numeric:tabular-nums;
+}
+.feed .time.today{color:var(--peach);font-weight:600}
+.feed .txt{flex:1;min-width:0}
+.feed .txt b{font-size:14.2px;font-weight:600;color:var(--ink);display:block;margin-bottom:2px}
+.feed .txt b:hover{color:var(--brand-2)}
+.feed .txt span{font-size:12.8px;color:var(--ink-3);line-height:1.55}
+.feed .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);color:var(--ink-3);margin-top:2px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{
+  display:block;padding:15px 14px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:linear-gradient(160deg,#fff,#fafbff);
+  transition:.2s;
+}
+.cat:hover{border-color:var(--brand-2);background:linear-gradient(160deg,#f8f7ff,#f2f0ff);transform:translateY(-2px)}
+.cat b{display:block;font-size:14.5px;margin-bottom:3px}
+.cat span{font-size:12px;color:var(--ink-3);line-height:1.5;display:block}
+
+/* 深度解析 */
+.deep h2{font-size:22px;margin-bottom:6px}
+.deep .lead{font-size:14px;color:var(--ink-3);margin-bottom:20px}
+.deep h3{
+  font-size:16.5px;margin:24px 0 10px;padding-left:12px;
+  border-left:3px solid var(--peach);line-height:1.4;
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:14.6px;color:var(--ink-2);line-height:1.85;margin-bottom:12px}
+.deep ul,.deep ol{font-size:14.4px;color:var(--ink-2);line-height:1.8}
+.deep .quote{
+  background:linear-gradient(135deg,#faf8ff,#fdf4ee);
+  border-left:4px solid var(--brand-2);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:14px 18px;margin:16px 0;font-size:14px;color:var(--ink-2);
+}
+.deep .quote b{color:var(--brand)}
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;margin:16px 0;
+}
+.compare > div{padding:14px 16px}
+.compare > div:first-child{background:#f7f6ff;border-right:1px solid var(--line)}
+.compare > div:last-child{background:#fdf6f1}
+.compare h4{font-size:14px;margin-bottom:8px}
+.compare ul{padding-left:18px;margin:0;font-size:13.5px}
+.compare li{margin-bottom:5px;color:var(--ink-2)}
+
+/* 消费指南步骤 */
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{
+  counter-increment:s;position:relative;padding:0 0 20px 46px;
+}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:0;
+  width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+}
+.steps li::after{
+  content:"";position:absolute;left:14.5px;top:34px;bottom:4px;width:2px;
+  background:var(--line);
+}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font-size:14.8px;margin-bottom:4px}
+.steps span{font-size:13.6px;color:var(--ink-3);line-height:1.65}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);
+  margin-bottom:10px;background:#fff;overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 4px 16px rgba(108,92,231,.1)}
+.faq summary{
+  padding:14px 44px 14px 16px;cursor:pointer;font-size:14.8px;font-weight:600;
+  position:relative;list-style:none;line-height:1.5;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";position:absolute;right:18px;top:50%;
+  width:8px;height:8px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);
+  transform:translateY(-70%) rotate(45deg);transition:.25s;
+}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg);border-color:var(--brand-2)}
+.faq .ans{padding:0 16px 15px;font-size:14px;color:var(--ink-2);line-height:1.8;border-top:1px dashed var(--line);padding-top:12px;margin-top:0}
+.faq .ans p{margin-bottom:8px}
+.faq .ans p:last-child{margin-bottom:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cmt{
+  background:var(--bg);border-radius:var(--radius-sm);padding:13px 15px;
+  border:1px solid var(--line);
+}
+.cmt-h{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;
+}
+.cmt-h b{font-size:13.2px}
+.cmt-h .when{margin-left:auto;font-size:11.5px;color:var(--ink-3)}
+.cmt p{font-size:13.2px;color:var(--ink-2);line-height:1.65;margin:0}
+.cmt .re{
+  display:inline-block;margin-top:7px;font-size:11.5px;color:var(--brand-2);
+  background:#eeedfc;padding:1px 8px;border-radius:10px;
+}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{
+  display:flex;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.news-item:first-child{padding-top:0}
+.news-item:last-child{border-bottom:none;padding-bottom:0}
+.news-item img{
+  width:130px;height:86px;flex:none;border-radius:var(--radius-sm);object-fit:cover;
+  background:var(--bg);
+}
+.news-item .nc{flex:1;min-width:0}
+.news-item h3{font-size:15px;margin-bottom:5px;line-height:1.45}
+.news-item h3:hover{color:var(--brand-2)}
+.news-item p{font-size:12.9px;color:var(--ink-3);line-height:1.6;margin-bottom:6px}
+.news-item .meta{font-size:11.8px;color:var(--ink-3)}
+.news-item .meta .src{color:var(--brand-2)}
+
+/* 相关推荐 标签索引 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:10px}
+.reco-tags a{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:8px 15px;border-radius:22px;font-size:13.5px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:.18s;
+}
+.reco-tags a:hover{background:var(--brand-2);color:#fff;border-color:var(--brand-2);transform:translateY(-1px)}
+.reco-tags a .cnt{font-size:11.5px;opacity:.65}
+
+/* 榜单分层 */
+.rank-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rank h4{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.rank h4 .pill{font-size:11px;font-weight:600;padding:2px 8px;border-radius:10px}
+.pill.b{background:#eeedfc;color:#5347c4}
+.pill.p{background:var(--peach-soft);color:#c85f36}
+.rank ol{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank ol li{
+  counter-increment:r;display:flex;gap:10px;align-items:baseline;
+  padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.rank ol li:last-child{border-bottom:none}
+.rank ol li::before{
+  content:counter(r);flex:none;font-size:12px;font-weight:700;color:var(--ink-3);
+  width:16px;
+}
+.rank ol li .score{margin-left:auto;font-size:11.8px;color:var(--ink-3);flex:none}
+.rank ol li a:hover{color:var(--brand-2)}
+
+/* 页尾 */
+.site-foot{
+  background:#191a26;color:#b9bbcc;margin-top:10px;
+}
+.site-foot .wrap{max-width:var(--max);margin:0 auto;padding:44px 20px 26px}
+.foot-top{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:32px;padding-bottom:28px;border-bottom:1px solid #2c2e40}
+.foot-brand .logo{margin-bottom:12px}
+.foot-brand .logo .name{color:#fff}
+.foot-brand p{font-size:13px;line-height:1.75;color:#8e90a6;max-width:330px;margin-bottom:0}
+.foot-col h4{font-size:13.5px;color:#fff;margin-bottom:12px;letter-spacing:.03em}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col li{margin-bottom:8px}
+.foot-col a{font-size:13px;color:#9a9cb2;transition:.16s}
+.foot-col a:hover{color:var(--peach)}
+.foot-bottom{
+  padding-top:20px;display:flex;justify-content:space-between;gap:14px;
+  font-size:12.3px;color:#6f7188;flex-wrap:wrap;line-height:1.7;
+}
+.foot-bottom .disc{max-width:720px}
+
+/* 空状态 */
+.empty{display:none;padding:26px;text-align:center;color:var(--ink-3);font-size:14px;background:var(--bg);border-radius:var(--radius-sm);border:1px dashed var(--line)}
+.empty.show{display:block}
+
+/* 返回顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:24px;z-index:50;
+  width:42px;height:42px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 6px 20px rgba(59,63,143,.4);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.to-top svg{width:18px;height:18px}
+
+/* ============ 响应式 ============ */
+@media (max-width:1100px){
+  .layout{grid-template-columns:minmax(0,1fr) 262px;}
+  .channels{display:none}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .overview-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:26px;padding:40px 20px 44px}
+  .hero-visual{height:220px;max-width:420px}
+  .orb-a{width:130px;height:130px;left:0;top:20px}
+  .orb-b{width:110px;height:110px;right:0;bottom:14px}
+  .orb-c{width:56px;height:56px;right:0;top:0}
+  .nav{display:none}
+  .search-box input{width:150px}
+  .search-box input:focus{width:170px}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .comments{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .aside{position:static;flex-direction:row;flex-wrap:wrap}
+  .aside .panel{flex:1;min-width:240px}
+  .news-item img{width:104px;height:72px}
+}
+@media (max-width:740px){
+  :root{--ann-h:40px;--head-h:58px;--gap:16px}
+  body{font-size:14.5px}
+  .announce .wrap{padding:0 14px;gap:8px}
+  .announce .tag{display:none}
+  .announce a.jump{display:none}
+  .site-head .wrap{padding:0 14px;gap:10px}
+  .logo .name{font-size:15px}
+  .search-box{display:none}
+  .head-tools .btn-ghost{padding:7px 11px;font-size:12.5px}
+  .layout{padding:20px 14px 46px}
+  .block{padding:20px 16px 22px}
+  .block-head h2{font-size:18.5px}
+  .card-grid{grid-template-columns:1fr}
+  .overview-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .rank-cols{grid-template-columns:1fr;gap:14px}
+  .compare{grid-template-columns:1fr}
+  .compare > div:first-child{border-right:none;border-bottom:1px solid var(--line)}
+  .news-item{flex-direction:column;gap:9px}
+  .news-item img{width:100%;height:150px}
+  .feed .time{width:60px;font-size:11.5px}
+  .aside{flex-direction:column}
+  .aside .panel{min-width:0}
+  .site-foot .wrap{padding:32px 14px 22px}
+  .foot-top{grid-template-columns:1fr;gap:22px;padding-bottom:22px}
+  .foot-bottom{flex-direction:column;gap:8px}
+  .to-top{right:14px;bottom:16px;width:38px;height:38px}
+  .hero h1{font-size:29px}
+  .hero .lede{font-size:14.5px}
+  .deep p{font-size:14.2px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 吸顶公告条 ============ -->
+<div class="announce">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="tag">今日更新</span>
+    <span class="txt">11 月 25 日新增 9 条梗词释义：坤系表达 5 条、桃子系表达 4 条，语义对照表同步更新</span>
+    <a class="jump" href="/#feed">查看更新</a>
+  </div>
+</div>
+
+<!-- ============ 吸顶页头 ============ -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/#top" aria-label="男生的坤与女生的桃子 首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="9" cy="10" r="4.2" stroke="#fff" stroke-width="1.7"/>
+          <circle cx="15.4" cy="14.4" r="3.2" fill="#fff" fill-opacity=".85"/>
+          <path d="M9 6.2V4.4M9 13.8v1.8M5.2 10H3.4M12.8 10h1.8" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="name">男生的<span>坤</span>与女生的桃子</span>
+    </a>
+    <nav class="nav" aria-label="频道导航">
+      <a href="/#overview">梗词概览</a>
+      <a href="/#featured">精选条目</a>
+      <a href="/#feed">最新更新</a>
+      <a href="/#cats">分类索引</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">观看路径</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">社区评论</a>
+      <a href="/#news">相关资讯</a>
+      <a href="/#reco">延伸方向</a>
+      <a href="/#rank">口碑分层</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="搜索条目 / 语义 / 场景" aria-label="站内搜索梗词条目">
+      </div>
+      <button class="btn-ghost" type="button" onclick="document.getElementById('q').focus()">检索</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 首屏 ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-eyebrow"><i aria-hidden="true"></i>网络梗文化 · 性别化表达观察</span>
+      <h1>男生的坤与女生的桃子</h1>
+      <p class="lede">一个词在两个性别语境里长出两副面孔：男生的坤偏向自嘲与调侃，女生的桃子偏向柔软与亲密。这里把来源、用法、语义边界和典型例句拆开来对照，帮你看懂同一句热梗为什么在不同人嘴里意思不一样。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/#deep">读语义对照解析
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn-outline" href="/#featured">看精选条目</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="orb orb-a"><span>坤 · 自嘲</span></div>
+      <div class="orb orb-b"><span>桃子 · 柔软</span></div>
+      <div class="orb orb-c"><span>梗</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 主布局：三栏门户 ============ -->
+<div class="layout">
+
+  <!-- 左频道栏 -->
+  <aside class="channels" aria-label="频道索引">
+    <h2>频道</h2>
+    <ul>
+      <li><a href="/#overview">梗词概览<span class="n">01</span></a></li>
+      <li><a href="/#featured">精选条目<span class="n">02</span></a></li>
+      <li><a href="/#feed">最新更新<span class="n">03</span></a></li>
+      <li><a href="/#cats">分类索引<span class="n">04</span></a></li>
+      <li><a href="/#deep">深度解析<span class="n">05</span></a></li>
+      <li><a href="/#guide">观看路径<span class="n">06</span></a></li>
+      <li><a href="/#faq">常见问答<span class="n">07</span></a></li>
+      <li><a href="/#comments">社区评论<span class="n">08</span></a></li>
+      <li><a href="/#news">相关资讯<span class="n">09</span></a></li>
+      <li><a href="/#reco">延伸方向<span class="n">10</span></a></li>
+      <li><a href="/#rank">口碑分层<span class="n">11</span></a></li>
+    </ul>
+  </aside>
+
+  <!-- 中主内容 -->
+  <main class="layout-main">
+
+    <!-- 01 概览 -->
+    <section class="block" id="overview">
+      <div class="block-head">
+        <div>
+          <h2>梗词概览：两个词、两套语境</h2>
+          <p class="sub">先分清"坤"与"桃子"各自指什么，再看它们怎么被性别化使用</p>
+        </div>
+      </div>
+      <div class="overview">
+        <p>在中文社交平台的流行语系统里，「<span class="hl">男生的坤</span>」和「<span class="hl">女生的桃子</span>」并不是同一件事的两个版本，而是两条各自生长的语义支线。前者脱胎于选秀与二次创作文化中对某个名字的谐音化处理，逐渐被男性用户借去表达"有点尴尬但又不失体面"的自嘲姿态；后者则更多来自水果意象、可爱化表达与亲密关系的隐喻，在女性用户之间被用于描述柔软、甜、带点撒娇意味的状态。</p>
+        <p>两者的共同点在于"被性别化的使用习惯"：同一个汉字，男生说出来常带调侃、化解尴尬、群体认同的味道；女生说出来常带亲昵、示弱、情绪联结的味道。差异则体现在语义落点——坤更接近"姿态"，桃子更接近"状态"。理解这条分界线，是看懂大量社媒对话的前提。</p>
+        <p>本页把两类表达拆成可以逐条对照的条目，覆盖来源演变、使用场景、语义边界、典型例句与社区真实反馈。如果你只是想知道别人说这句话时到底什么意思，直接跳到深度解析的对照表最快；如果你想找具体条目，精选条目和分类索引更合适。</p>
+        <div class="overview-grid">
+          <div class="ov-item">
+            <h4>源头：选秀与谐音</h4>
+            <p>坤系表达最早来自对特定名字的谐音改写，经二次创作扩散成群体暗号。</p>
+          </div>
+          <div class="ov-item">
+            <h4>源头：水果与亲昵</h4>
+            <p>桃子系表达依托水果意象的甜软联想，在亲密关系与女性社区里沉淀。</p>
+          </div>
+          <div class="ov-item">
+            <h4>差异：姿态 vs 状态</h4>
+            <p>坤偏向对外展示的自我调侃，桃子偏向对内传递的情绪温度。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 精选条目 -->
+    <section class="block" id="featured">
+      <div class="block-head">
+        <div>
+          <h2>精选条目：九条值得先看的梗词</h2>
+          <p class="sub">每条列出类型标签、使用场景与一句话看点</p>
+        </div>
+        <a class="link" href="/#cats">按分类筛选 →</a>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-k="坤 自嘲 选秀 男生">
+          <div class="thumb"><img src="https://picsum.photos/seed/kun-zichao11/400/300" width="400" height="300" loading="lazy" alt="男性用户自嘲式坤系表达场景截图">
+            <span class="type">坤系 · 自嘲</span></div>
+          <div class="body">
+            <h3><a href="/#deep">男生说"坤了"到底在说什么</a></h3>
+            <p class="desc">当男生用"坤了"形容一次失败或尴尬，重点不在贬义，而在用夸张谐音把场面轻轻放下。属于低成本化解窘境的社交润滑剂。</p>
+            <div class="tags"><span class="tag brand">自嘲</span><span class="tag">谐音梗</span><span class="tag">群体暗号</span></div>
+            <div class="foot"><span class="hot">热度 96</span><span>更新 11-24</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="桃子 撒娇 亲密 女生">
+          <div class="thumb"><img src="https://picsum.photos/seed/peach-sajiao08/400/300" width="400" height="300" loading="lazy" alt="女性用户使用桃子系亲昵表达的聊天界面">
+            <span class="type">桃子系 · 亲昵</span></div>
+          <div class="body">
+            <h3><a href="/#deep">"桃子语气"是怎么被听出来的</a></h3>
+            <p class="desc">桃子系表达靠语气词、叠词和软收尾构成。同样一句拒绝，加不加"啦""嘛"会被听成完全不同的两种态度。</p>
+            <div class="tags"><span class="tag peach">撒娇</span><span class="tag">语气词</span><span class="tag">亲密关系</span></div>
+            <div class="foot"><span class="hot">热度 93</span><span>更新 11-23</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="坤 桃子 性别 对照 语义">
+          <div class="thumb"><img src="https://picsum.photos/seed/duibiao-kunpeach05/400/300" width="400" height="300" loading="lazy" alt="坤系与桃子系语义对照表封面">
+            <span class="type">对照 · 语义</span></div>
+          <div class="body">
+            <h3><a href="/#deep">坤与桃子的语义对照表</a></h3>
+            <p class="desc">把两个词按"使用者、场合、情绪方向、被接收的效果"四个维度并排列出，一眼看清为什么同一句热梗会分岔成两种含义。</p>
+            <div class="tags"><span class="tag brand">语义对照</span><span class="tag">性别视角</span><span class="tag">热梗</span></div>
+            <div class="foot"><span class="hot">热度 91</span><span>更新 11-25</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="坤 社死 化解 男生">
+          <div class="thumb"><img src="https://picsum.photos/seed/kun-shesi17/400/300" width="400" height="300" loading="lazy" alt="男生用坤系表达化解社交尴尬的对话">
+            <span class="type">坤系 · 场景</span></div>
+          <div class="body">
+            <h3><a href="/#feed">社死现场里的"坤式收尾"</a></h3>
+            <p class="desc">男生在群聊里说错话、发错图之后，用一句坤系调侃把注意力引开，是这类表达最高频的实际用途，比字面意思重要得多。</p>
+            <div class="tags"><span class="tag">社死</span><span class="tag">化解尴尬</span><span class="tag">群聊</span></div>
+            <div class="foot"><span class="hot">热度 88</span><span>更新 11-21</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="桃子 水果 隐喻 可爱">
+          <div class="thumb"><img src="https://picsum.photos/seed/peach-shuiguo12/400/300" width="400" height="300" loading="lazy" alt="桃子水果意象与可爱化表达视觉图">
+            <span class="type">桃子系 · 意象</span></div>
+          <div class="body">
+            <h3><a href="/#deep">为什么是桃子，不是苹果或樱桃</a></h3>
+            <p class="desc">桃子的粉、软、多汁三重联想，恰好对上"甜、软、易被照顾"的情绪需求。换成苹果太硬，换成樱桃又太小众。</p>
+            <div class="tags"><span class="tag peach">水果隐喻</span><span class="tag">可爱化</span><span class="tag">联想</span></div>
+            <div class="foot"><span class="hot">热度 86</span><span>更新 11-19</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="坤 桃子 误用 边界 冒犯">
+          <div class="thumb"><img src="https://picsum.photos/seed/wuyong-bianjie09/400/300" width="400" height="300" loading="lazy" alt="梗词误用与冒犯边界说明配图">
+            <span class="type">边界 · 误用</span></div>
+          <div class="body">
+            <h3><a href="/#faq">哪些场合说"坤"会翻车</a></h3>
+            <p class="desc">自嘲是安全的，指向别人就未必。面对不熟的人、正式场合、对方明显不接梗时，这类谐音表达容易从玩笑滑向冒犯。</p>
+            <div class="tags"><span class="tag brand">使用边界</span><span class="tag">冒犯风险</span><span class="tag">场合判断</span></div>
+            <div class="foot"><span class="hot">热度 84</span><span>更新 11-22</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="桃子 女性社区 表达 状态">
+          <div class="thumb"><img src="https://picsum.photos/seed/peach-shequ14/400/300" width="400" height="300" loading="lazy" alt="女性社区中桃子系表达使用场景">
+            <span class="type">桃子系 · 社区</span></div>
+          <div class="body">
+            <h3><a href="/#comments">女生之间的"桃子状态"指什么</a></h3>
+            <p class="desc">"今天很桃子"通常不是说长相，而是形容一种松软、想被照顾、不想硬撑的心情。很多女性用户用它替代"emo"来降低沉重感。</p>
+            <div class="tags"><span class="tag peach">情绪状态</span><span class="tag">女性社区</span><span class="tag">替代词</span></div>
+            <div class="foot"><span class="hot">热度 82</span><span>更新 11-20</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="坤 二次创作 鬼畜 扩散">
+          <div class="thumb"><img src="https://picsum.photos/seed/kun-guichu21/400/300" width="400" height="300" loading="lazy" alt="坤系表达二次创作鬼畜视频封面">
+            <span class="type">坤系 · 传播</span></div>
+          <div class="body">
+            <h3><a href="/#news">鬼畜二创把小众谐音推成大众梗</a></h3>
+            <p class="desc">坤系表达真正出圈靠的是剪辑与混音二创：旋律洗脑、动作可复制，才有后来跨平台、跨年龄层的低成本模仿。</p>
+            <div class="tags"><span class="tag">二次创作</span><span class="tag">鬼畜</span><span class="tag">传播路径</span></div>
+            <div class="foot"><span class="hot">热度 80</span><span>更新 11-18</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-k="坤 桃子 情侣 对话 差异">
+          <div class="thumb"><img src="https://picsum.photos/seed/qinglv-duihua16/400/300" width="400" height="300" loading="lazy" alt="情侣对话中坤系与桃子系表达差异示意">
+            <span class="type">对照 · 对话</span></div>
+          <div class="body">
+            <h3><a href="/#guide">情侣聊天里的两种"软"</a></h3>
+            <p class="desc">男生用坤系软下来，是承认自己搞砸了；女生用桃子系软下来，是希望对方先给台阶。方向不同，但都在争取关系的缓冲带。</p>
+            <div class="tags"><span class="tag brand">情侣对话</span><span class="tag">缓冲</span><span class="tag">性别差异</span></div>
+            <div class="foot"><span class="hot">热度 78</span><span>更新 11-25</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有匹配的条目，换个关键词试试，比如"自嘲""撒娇""社死""边界"。</div>
+    </section>
+
+    <!-- 03 最新更新 -->
+    <section class="block" id="feed">
+      <div class="block-head">
+        <div>
+          <h2>最新更新与社区动态</h2>
+          <p class="sub">条目释义修订、例句补充与讨论热度变化</p>
+        </div>
+      </div>
+      <ul class="feed">
+        <li><span class="time today">今天 09:40</span><div class="txt"><b>"坤了"词条补充第 3 类用法</b><span>新增"用于自嘲考试失利"场景，附 4 条真实群聊例句。</span></div><span class="badge">条目修订</span></li>
+        <li><span class="time today">今天 08:15</span><div class="txt"><b>"桃子语气"例句库扩充至 46 条</b><span>按"撒娇、拒绝、道歉、求和"四类重新归类，便于对照。</span></div><span class="badge">例句库</span></li>
+        <li><span class="time">昨天 21:10</span><div class="txt"><b>坤与桃子语义对照表更新第 4 版</b><span>增加"被接收方感受"维度，补上误读风险提示。</span></div><span class="badge">对照表</span></li>
+        <li><span class="time">昨天 16:32</span><div class="txt"><b>新增"社死现场坤式收尾"案例 6 则</b><span>来自群聊与弹幕，集中展示化解尴尬的具体话术。</span></div><span class="badge">案例</span></li>
+        <li><span class="time">11-23 19:05</span><div class="txt"><b>"桃子状态"讨论帖突破 2000 条回复</b><span>用户集中讨论该词能否替代"emo"表达低落情绪。</span></div><span class="badge">社区</span></li>
+        <li><span class="time">11-23 11:20</span><div class="txt"><b>"为什么是桃子"补充水果意象比较</b><span>加入苹果、樱桃、草莓三组对照，说明联想差异来源。</span></div><span class="badge">条目修订</span></li>
+        <li><span class="time">11-22 20:48</span><div class="txt"><b>"坤式冒犯边界"新增三条判断规则</b><span>明确不熟关系、正式场合、对方不接梗三种高风险情形。</span></div><span class="badge">边界</span></li>
+        <li><span class="time">11-21 14:16</span><div class="txt"><b>鬼畜二创传播路径图上线</b><span>梳理从小众谐音到跨平台模仿的四个阶段节点。</span></div><span class="badge">传播</span></li>
+        <li><span class="time">11-20 10:02</span><div class="txt"><b>"情侣对话里的两种软"示例补充</b><span>新增 5 组对话截取，标注缓冲方向差异。</span></div><span class="badge">对照</span></li>
+        <li><span class="time">11-18 22:35</span><div class="txt"><b>桃子系表达新增"叠词清单"</b><span>收录 18 个高频叠词及其语气强度分级。</span></div><span class="badge">清单</span></li>
+      </ul>
+    </section>
+
+    <!-- 04 分类入口 -->
+    <section class="block" id="cats">
+      <div class="block-head">
+        <div>
+          <h2>分类索引：按语义方向找条目</h2>
+          <p class="sub">点击分类可筛选上方精选条目</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="/#featured" data-filter="自嘲"><b>自嘲式表达</b><span>把失败说轻的谐音用法</span></a>
+        <a class="cat" href="/#featured" data-filter="撒娇"><b>撒娇语气</b><span>叠词、语气词与软收尾</span></a>
+        <a class="cat" href="/#featured" data-filter="社死"><b>社死化解</b><span>群聊里把尴尬引开</span></a>
+        <a class="cat" href="/#featured" data-filter="边界"><b>使用边界</b><span>哪些场合会翻车</span></a>
+        <a class="cat" href="/#featured" data-filter="语义对照"><b>语义对照</b><span>两词并排比差异</span></a>
+        <a class="cat" href="/#featured" data-filter="水果隐喻"><b>水果隐喻</b><span>为什么偏偏选桃子</span></a>
+        <a class="cat" href="/#featured" data-filter="传播"><b>传播路径</b><span>从谐音到大众梗</span></a>
+        <a class="cat" href="/#featured" data-filter="情侣对话"><b>亲密对话</b><span>关系里的缓冲表达</span></a>
+      </div>
+    </section>
+
+    <!-- 05 深度解析 -->
+    <section class="block deep" id="deep">
+      <h2>深度解析：同一个字，为什么长出两副面孔</h2>
+      <p class="lead">从语义落点、情绪方向、接收效果三个层面，拆开坤系与桃子系表达的差异结构。</p>
+
+      <h3>一、语义落点：一个说姿态，一个说状态</h3>
+      <p>坤系表达的核心落在"姿态"上。男生说"坤了"时，描述的往往不是事情本身多严重，而是自己此刻的站位——我知道这有点丢人，但我打算用玩笑把它接住。这个字承担的是动作性的功能：把尴尬摊开、承认、然后轻轻盖过去。</p>
+      <p>桃子系表达的核心落在"状态"上。女生说"今天很桃子"，描述的是一种内部感受：松软、不想硬撑、希望被温柔对待。它不指向任何具体事件，而是给当下的情绪贴一个不那么沉重的标签。</p>
+      <div class="quote">一句话概括：<b>坤是把事情说轻，桃子是把心情说软。</b>前者处理外部场面，后者处理内部感受。</div>
+
+      <h3>二、四个维度并排看</h3>
+      <div class="compare">
+        <div>
+          <h4>男生的坤</h4>
+          <ul>
+            <li>典型使用者：男性用户为主，青年群体更密集</li>
+            <li>高频场合：群聊、弹幕、游戏语音、宿舍对话</li>
+            <li>情绪方向：向外释放，带调侃与自我解构</li>
+            <li>被接收效果：多数时候被理解为"他在化解"</li>
+            <li>风险点：指向他人时容易从玩笑变成冒犯</li>
+          </ul>
+        </div>
+        <div>
+          <h4>女生的桃子</h4>
+          <ul>
+            <li>典型使用者：女性用户为主，亲密关系内更常见</li>
+            <li>高频场合：私聊、朋友圈、女性社区、情侣对话</li>
+            <li>情绪方向：向内传递，带亲昵与示弱意味</li>
+            <li>被接收效果：多数时候被理解为"她在求缓冲"</li>
+            <li>风险点：在正式沟通里使用会被读成不专业</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>三、为什么"谐音"能承载自嘲，而"水果"能承载亲昵</h3>
+      <p>谐音梗天然的属性是"隔了一层"。说出谐音的那一刻，说话人已经主动把严肃性抽掉了一截，这正好对上自嘲需要的心理距离——我既承认了这件事，又没完全认领它的重量。坤系表达能长期存活，靠的就是这层距离感。</p>
+      <p>水果意象走的是另一条路。桃子有粉、软、多汁三重直观联想，指向"甜"和"易被照顾"。当一个人用桃子来形容自己，她实际上是在调用一整套关于柔软的文化联想，让对方不必追问细节就能接收到情绪信号。换成苹果太硬，换成樱桃又太小众，桃子刚好卡在辨识度和联想力之间。</p>
+
+      <h3>四、判断一个用法是否得体，看三个信号</h3>
+      <ol>
+        <li><b>关系距离。</b>熟人之间说坤是默契，陌生人之间说坤是试探。关系越远，谐音越容易被听成字面攻击。</li>
+        <li><b>场合正式度。</b>工作群、公开评论区、需要留痕的沟通里，桃子系和坤系都应该收起来，它们依赖的是低约束语境。</li>
+        <li><b>对方是否接梗。</b>如果对方没有用同类表达回应，说明这条通道没打开，继续用就变成单方面输出。</li>
+      </ol>
+
+      <h3>五、被误读最多的两种情形</h3>
+      <p>第一种是把男生的坤系自嘲听成真的在贬低谁。实际上多数情况下主语是"我"，宾语是"我刚干的蠢事"，与旁人无关。第二种是把女生的桃子系表达当成无差别撒娇。实际上它在很多语境里是"我现在没有力气硬撑"，是一种降低期待的求助，而不是索要关注。</p>
+      <p>这两种误读的共同根源，都是把性别化的表达习惯直接等同于固定的性格标签。梗是工具，不是身份证。</p>
+    </section>
+
+    <!-- 06 观看路径 -->
+    <section class="block" id="guide">
+      <div class="block-head">
+        <div>
+          <h2>观看路径：四步摸清两套表达</h2>
+          <p class="sub">从最省力的入口开始，逐步建立判断力</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>先看语义对照表</b><span>不急着背例句，先把"姿态 vs 状态"这条主线记住。有了主线，后面所有例句都能对号入座。</span></li>
+        <li><b>再看高频场景条目</b><span>社死化解、撒娇语气、情侣对话三块最贴近日常，看完基本能判断自己遇到的对话属于哪一类。</span></li>
+        <li><b>补边界规则</b><span>重点读"哪些场合说坤会翻车"。判断一个梗能不能用，边界比含义更重要。</span></li>
+        <li><b>最后看社区评论</b><span>评论里能看到大量真实语感反馈，包括中性甚至反感的意见，比单看释义更接近实际使用。</span></li>
+      </ol>
+      <p style="font-size:13.5px;color:var(--ink-3);margin-top:14px;margin-bottom:0">判断一个条目值不值得细读，可以看三点：是否给出具体例句、是否说明使用场合、是否提示风险。三者齐全的条目，实用度通常最高。</p>
+    </section>
+
+    <!-- 07 FAQ -->
+    <section class="block faq" id="faq">
+      <div class="block-head">
+        <div>
+          <h2>常见问答</h2>
+          <p class="sub">围绕具体用法与判断标准的六个问题</p>
+        </div>
+      </div>
+
+      <details open>
+        <summary>男生说"坤了"，是在骂人吗？</summary>
+        <div class="ans"><p>多数情况下不是。主语通常是说话人自己，宾语是自己刚做的某件蠢事或遇到的尴尬场面，功能接近"我认了"。但如果这句话指向别人，尤其是关系不熟的人，就很容易被听成贬低。</p></div>
+      </details>
+
+      <details>
+        <summary>"桃子"和"可爱"能直接互换吗？</summary>
+        <div class="ans"><p>不能完全互换。可爱偏向对外貌或行为的评价，桃子偏向一种带柔软感的情绪状态，且通常包含"想被照顾"的意味。说一个人很可爱，是描述她；说她今天很桃子，更接近描述她的心情。</p></div>
+      </details>
+
+      <details>
+        <summary>第一次接触这两类表达，从哪条开始看比较好？</summary>
+        <div class="ans"><p>建议先看语义对照表，把"姿态 vs 状态"的分界线建立起来，再挑社死化解和撒娇语气两个场景条目。这两块例句密度最高，看完就能应付大部分日常对话。</p></div>
+      </details>
+
+      <details>
+        <summary>为什么桃子系表达常被说成"撒娇"？</summary>
+        <div class="ans"><p>因为它大量依赖叠词、语气词和软收尾，这些形式特征在中文里长期与亲密、示弱绑定。但撒娇只是其中一种用法，很多女生用它来表达"今天撑不住了"，重点在求助而非索取关注。</p></div>
+      </details>
+
+      <details>
+        <summary>在正式场合使用这类梗会有什么问题？</summary>
+        <div class="ans"><p>两类表达都依赖低约束语境。在工作群、公开评论区、需要留痕的沟通里使用，会被读成不专业，而且谐音和软语气在文字沟通中缺少语调提示，误读概率明显上升。</p></div>
+      </details>
+
+      <details>
+        <summary>判断一个梗词条目是否可信，看什么？</summary>
+        <div class="ans"><p>看三点：有没有具体例句、有没有标明使用场合、有没有提示误用风险。只给结论不给例子的释义，通常难以直接用于实际对话判断。另外，评论区的真实语感反馈也值得参考。</p></div>
+      </details>
+    </section>
+
+    <!-- 08 评论 -->
+    <section class="block" id="comments">
+      <div class="block-head">
+        <div>
+          <h2>社区评论：真实语感反馈</h2>
+          <p class="sub">来自不同使用者的 14 条意见，含中性评价</p>
+        </div>
+      </div>
+      <div class="comments">
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#6c5ce7">林</span><b>林间有风</b><span class="when">今天 10:12</span></div><p>我们宿舍现在"坤了"已经变成口头禅了，考试没考好说一句，气氛马上就不那么沉。</p><span class="re">坤系 · 自嘲</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#e8825a">桃</span><b>桃桃不加冰</b><span class="when">今天 09:36</span></div><p>"今天很桃子"我真的每天都在说，比说emo轻松多了，别人也不会追问到底怎么了。</p><span class="re">桃子系 · 状态</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#3b3f8f">陈</span><b>陈默的默</b><span class="when">昨天 22:41</span></div><p>不太喜欢坤系表达，感觉还是在消费某个具体的人，玩梗也要有个度吧。</p><span class="re">中性偏保留</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#8e6cf0">南</span><b>南墙撞三次</b><span class="when">昨天 20:05</span></div><p>对照表那个"姿态 vs 状态"总结得挺准，我之前一直觉得两个词是一回事。</p><span class="re">语义对照</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#d96a3f">小</span><b>小满不是节气</b><span class="when">昨天 18:33</span></div><p>桃子语气的核心其实是语气词吧，去掉"啦""嘛"马上就不软了，试过。</p><span class="re">撒娇语气</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#5a5fd0">阿</span><b>阿柴不拆家</b><span class="when">昨天 15:47</span></div><p>边界那篇写得实在，我们组之前有人在工作群发坤系表情包，被领导点名了。</p><span class="re">使用边界</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#e8825a">软</span><b>软糖过期了</b><span class="when">11-24 21:20</span></div><p>女生之间说桃子更多是自我调侃吧，不一定是在撒娇，别一概而论。</p><span class="re">桃子系 · 补充</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#3b3f8f">老</span><b>老张头下棋</b><span class="when">11-24 17:08</span></div><p>我家孩子天天说这个，看完终于知道他在讲什么了，原来不是脏话。</p><span class="re">家长视角</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#6c5ce7">二</span><b>二次元搬砖工</b><span class="when">11-24 12:55</span></div><p>鬼畜二创确实是扩散关键，当年就是被混音视频洗脑才记住这个词的。</p><span class="re">传播路径</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#8e6cf0">半</span><b>半糖去冰</b><span class="when">11-23 23:14</span></div><p>情侣那段说得很对，男生认错用坤系，女生求台阶用桃子系，方向完全不一样。</p><span class="re">亲密对话</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#d96a3f">柠</span><b>柠檬精本精</b><span class="when">11-23 19:40</span></div><p>桃子为什么不是草莓？我觉得草莓联想更甜啊，这个解释我还是没被说服。</p><span class="re">中性质疑</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#5a5fd0">远</span><b>远方有海</b><span class="when">11-23 14:26</span></div><p>例句库那个分类做得细，按道歉和求和分开确实好查，希望再加一类"自嘲"。</p><span class="re">例句库建议</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#e8825a">暖</span><b>暖冬不暖</b><span class="when">11-22 22:03</span></div><p>说真的，桃子系表达在职场里还是少用，我同事用了被说不专业，挺冤的。</p><span class="re">使用边界</span></div>
+
+        <div class="cmt"><div class="cmt-h"><span class="avatar" style="background:#3b3f8f">大</span><b>大橘为重</b><span class="when">11-22 16:51</span></div><p>坤系我身边男生基本都在用，但确实是熟人局，陌生人面前没人敢说。</p><span class="re">坤系 · 场合</span></div>
+
+      </div>
+    </section>
+
+    <!-- 09 相关资讯 -->
+    <section class="block" id="news">
+      <div class="block-head">
+        <div>
+          <h2>相关资讯</h2>
+          <p class="sub">梗词领域的具体动态，日期均在近一个月内</p>
+        </div>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/peach-zhuangtai24/600/400" width="600" height="400" loading="lazy" alt="桃子状态讨论帖热度增长数据图">
+          <div class="nc">
+            <h3><a href="/#comments">"桃子状态"讨论帖两周内回复破两千</a></h3>
+            <p>用户集中讨论该词能否替代"emo"表达低落情绪，支持者认为更轻、不给人压力，反对者担心模糊了真实情绪。</p>
+            <span class="meta"><span class="src">社区观察</span> · 2026-11-23</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/kun-cixing26/600/400" width="600" height="400" loading="lazy" alt="坤系表达词条修订记录截图">
+          <div class="nc">
+            <h3><a href="/#feed">"坤了"词条完成第 4 轮释义修订</a></h3>
+            <p>新增"用于自嘲考试失利"与"用于形容设备卡顿"两类场景，例句总数增至 27 条，并首次标注风险等级。</p>
+            <span class="meta"><span class="src">词条维护</span> · 2026-11-25</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/bianjie-guifan28/600/400" width="600" height="400" loading="lazy" alt="梗词使用边界规则补充说明配图">
+          <div class="nc">
+            <h3><a href="/#faq">梗词使用边界新增三条判断规则</a></h3>
+            <p>规则围绕关系距离、场合正式度、对方是否接梗展开，明确三类高风险情形，被多个讨论小组转发引用。</p>
+            <span class="meta"><span class="src">规则更新</span> · 2026-11-22</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/guichu-chuanbo30/600/400" width="600" height="400" loading="lazy" alt="鬼畜二创传播路径示意图">
+          <div class="nc">
+            <h3><a href="/#deep">鬼畜二创传播路径图梳理完成</a></h3>
+            <p>把坤系表达从小众谐音到跨平台模仿拆成四个阶段，指出洗脑旋律和可复制动作是两个关键扩散条件。</p>
+            <span class="meta"><span class="src">传播研究</span> · 2026-11-21</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/peach-shuiguo32/600/400" width="600" height="400" loading="lazy" alt="水果意象联想比较图，桃子与苹果樱桃对照">
+          <div class="nc">
+            <h3><a href="/#deep">水果意象比较补充苹果与樱桃对照组</a></h3>
+            <p>通过三组对照说明桃子为何在"柔软、甜、辨识度"三项上占优，回应社区里"为什么不是草莓"的疑问。</p>
+            <span class="meta"><span class="src">条目补充</span> · 2026-11-19</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/qinglv-duihua34/600/400" width="600" height="400" loading="lazy" alt="情侣对话中缓冲表达差异分析图">
+          <div class="nc">
+            <h3><a href="/#guide">情侣对话缓冲表达案例新增五组</a></h3>
+            <p>标注男生认错与女生求台阶两种缓冲方向，指出方向不同但目标一致，都是为关系留出回旋空间。</p>
+            <span class="meta"><span class="src">案例补充</span> · 2026-11-20</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block" id="reco">
+      <div class="block-head">
+        <div>
+          <h2>相关推荐：延伸方向</h2>
+          <p class="sub">比热门条目更靠后的探索方向，按主题而非热度组织</p>
+        </div>
+      </div>
+      <div class="reco-tags">
+        <a href="/#deep">性别化语言习惯<span class="cnt">12 条</span></a>
+        <a href="/#deep">谐音梗的心理距离<span class="cnt">8 条</span></a>
+        <a href="/#deep">水果意象的联想机制<span class="cnt">6 条</span></a>
+        <a href="/#faq">梗词的冒犯边界<span class="cnt">9 条</span></a>
+        <a href="/#feed">二创与扩散路径<span class="cnt">7 条</span></a>
+        <a href="/#guide">亲密关系中的缓冲表达<span class="cnt">11 条</span></a>
+        <a href="/#comments">社区语感反馈收集<span class="cnt">14 条</span></a>
+        <a href="/#overview">姿态型与状态型表达对照<span class="cnt">5 条</span></a>
+      </div>
+    </section>
+
+    <!-- 11 口碑分层 -->
+    <section class="block" id="rank">
+      <div class="block-head">
+        <div>
+          <h2>条目可信度分层</h2>
+          <p class="sub">按例句密度、场合说明与风险提示三项综合排序</p>
+        </div>
+      </div>
+      <div class="rank-cols">
+        <div class="rank">
+          <h4><span class="pill b">坤系</span>高可信条目</h4>
+          <ol>
+            <li><a href="/#deep">"坤了"自嘲用法</a><span class="score">三项齐全</span></li>
+            <li><a href="/#faq">坤式冒犯边界</a><span class="score">三项齐全</span></li>
+            <li><a href="/#feed">社死现场坤式收尾</a><span class="score">缺风险提示</span></li>
+            <li><a href="/#news">鬼畜二创传播路径</a><span class="score">缺场合说明</span></li>
+            <li><a href="/#comments">群聊高频场景</a><span class="score">例句待补</span></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h4><span class="pill p">桃子系</span>高可信条目</h4>
+          <ol>
+            <li><a href="/#deep">"桃子语气"构成要素</a><span class="score">三项齐全</span></li>
+            <li><a href="/#deep">为什么是桃子而非苹果</a><span class="score">三项齐全</span></li>
+            <li><a href="/#comments">"桃子状态"情绪替代</a><span class="score">缺风险提示</span></li>
+            <li><a href="/#guide">情侣对话缓冲方向</a><span class="score">缺场合说明</span></li>
+            <li><a href="/#feed">叠词清单与语气强度</a><span class="score">例句待补</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="aside" aria-label="辅助信息">
+    <div class="panel">
+      <div class="panel-h"><h3>本周热读条目</h3><span class="more">11-19 至 11-25</span></div>
+      <ol class="hot-list">
+        <li><a href="/#deep">坤与桃子的语义对照表<span class="meta">热度 91 · 对照</span></a></li>
+        <li><a href="/#deep">"桃子语气"是怎么被听出来的<span class="meta">热度 93 · 语气</span></a></li>
+        <li><a href="/#deep">男生说"坤了"到底在说什么<span class="meta">热度 96 · 自嘲</span></a></li>
+        <li><a href="/#faq">哪些场合说"坤"会翻车<span class="meta">热度 84 · 边界</span></a></li>
+        <li><a href="/#comments">女生之间的"桃子状态"<span class="meta">热度 82 · 社区</span></a></li>
+        <li><a href="/#deep">为什么是桃子，不是苹果<span class="meta">热度 86 · 意象</span></a></li>
+        <li><a href="/#news">鬼畜二创的扩散路径<span class="meta">热度 80 · 传播</span></a></li>
+      </ol>
+    </div>
+
+    <div class="panel">
+      <div class="panel-h"><h3>近期更新时间线</h3></div>
+      <ul class="timeline">
+        <li><span class="d">11-25 09:40</span><b>"坤了"补充第 3 类用法</b></li>
+        <li><span class="d">11-25 08:15</span><b>桃子语气例句库扩充</b></li>
+        <li><span class="d">11-24 21:10</span><b>语义对照表更新第 4 版</b></li>
+        <li><span class="d">11-23 19:05</span><b>桃子状态讨论破两千回复</b></li>
+        <li><span class="d">11-22 20:48</span><b>坤式冒犯边界补三规则</b></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="/#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="9" cy="10" r="4.2" stroke="#fff" stroke-width="1.7"/>
+              <circle cx="15.4" cy="14.4" r="3.2" fill="#fff" fill-opacity=".85"/>
+              <path d="M9 6.2V4.4M9 13.8v1.8M5.2 10H3.4M12.8 10h1.8" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="name">男生的<span>坤</span>与女生的桃子</span>
+        </a>
+        <p>持续整理性别化网络表达的来源、用法与边界，以具体例句和场景判断替代笼统释义，服务关注网络文化与语言习惯的读者。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="/#overview">梗词概览</a></li>
+          <li><a href="/#featured">精选条目</a></li>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">观看路径</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>语义方向</h4>
+        <ul>
+          <li><a href="/#cats">自嘲式表达</a></li>
+          <li><a href="/#cats">撒娇语气</a></li>
+          <li><a href="/#cats">使用边界</a></li>
+          <li><a href="/#cats">水果隐喻</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>互动与动态</h4>
+        <ul>
+          <li><a href="/#comments">社区评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#reco">延伸方向</a></li>
+          <li><a href="/#rank">可信度分层</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="disc">条目释义与例句为社区整理内容，涉及使用者感受的表述以实际语境为准；榜单排序依据例句密度、场合说明与风险提示三项综合计算，统计截至 2026-11-25。</span>
+      <span>© 2026 男生的坤与女生的桃子 · 内容归档</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var grid = document.getElementById('cardGrid');
+  var empty = document.getElementById('emptyState');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+
+  function filterCards(term){
+    term = (term || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var hay = (c.getAttribute('data-k') || '') + ' ' + c.textContent.toLowerCase();
+      var ok = term === '' || hay.indexOf(term) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  if(q){
+    q.addEventListener('input', function(){ filterCards(q.value); });
+    q.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); filterCards(q.value); }
+      if(e.key === 'Escape'){ q.value = ''; filterCards(''); }
+    });
+  }
+
+  document.querySelectorAll('.cat[data-filter]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var f = el.getAttribute('data-filter') || '';
+      if(q) q.value = f;
+      filterCards(f);
+    });
+  });
+
+  var top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    top.classList.toggle('show', window.scrollY > 620);
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
